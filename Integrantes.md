@@ -1,1 +1,3 @@
-Augusto Henrique Jofre Silva - RA: 22.120.020-7
+ | Nome  | RA |
+| ------------- | ------------- |
+| Augusto Henrique Jofre Silva  | 22.120.020-7  |
