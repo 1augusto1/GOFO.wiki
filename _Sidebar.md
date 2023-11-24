@@ -14,6 +14,6 @@
 * [Actions](https://github.com/1augusto1/GOFO/actions)
 
 # Issues
-* [Issues](Issues)
+* [Issues](https://github.com/1augusto1/GOFO/issues)
 
 # Especificações
