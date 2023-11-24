@@ -1,4 +1,4 @@
-# Descrição do Projeto
+# Descrição do Sistema
 
 ## 1. Introdução
 Nosso sistema é um sistema de reservas para playgrounds de futebol. Atende também os jogadores e proprietários de playgrounds. Um administrador supervisiona as operações gerais do sistema e garante que nenhuma fraude ocorra. Qualquer pessoa pode se cadastrar no sistema e criar um perfil. Ele pode ver os parques infantis próximos a ele ou em uma área específica ou todos eles.
