@@ -11,7 +11,7 @@
 * [Diagrama de Máquina de Estado](Diagrama-de-Máquina-de-Estado)
 
 # CL
-* [Actions](Actions)
+* [Actions](https://github.com/1augusto1/GOFO/actions)
 
 # Issues
 * [Issues](Issues)
