@@ -10,10 +10,10 @@
 * [Modelo de Domínio](Modelo-de-Domínio)
 * [Diagrama de Máquina de Estado](Diagrama-de-Máquina-de-Estado)
 
+# Especificações
+
 # CL
 * [Actions](https://github.com/1augusto1/GOFO/actions)
 
 # Issues
 * [Issues](https://github.com/1augusto1/GOFO/issues)
-
-# Especificações
