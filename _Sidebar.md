@@ -4,7 +4,7 @@
 * [Home](Home)
 
 # Diagramas
-* [Diagrama de Casos de Uso](Diagrama de Casos de Uso)
+* [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 * [Diagramas de Sequência](Sequência)
 * [Diagrama de Classe](Diagrama de Classe)
 * [Modelo de Domínio](Modelo de Domínio)
