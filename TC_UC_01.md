@@ -9,8 +9,8 @@
 #### Cenário 1: Registro bem-sucedido
 - **Pré-condição:** O usuário não está registrado no sistema.
 - **Passos:**
-  1. Preencher todos os campos obrigatórios com dados válidos.
-  2. Submeter o formulário de registro.
+1. Preencher todos os campos obrigatórios com dados válidos.
+2. Submeter o formulário de registro.
 - **Resultados Esperados:** 
   - O sistema deve aceitar os dados e registrar o usuário.
   - O sistema deve informar que o registro foi bem-sucedido.
@@ -18,9 +18,9 @@
 #### Cenário 2: Falha no registro por ID já existente
 - **Pré-condição:** O ID já existe no sistema.
 - **Passos:**
-  1. Preencher o campo ID com um que já está em uso.
-  2. Preencher os demais campos obrigatórios com dados válidos.
-  3. Submeter o formulário de registro.
+1. Preencher o campo ID com um que já está em uso.
+2. Preencher os demais campos obrigatórios com dados válidos.
+3. Submeter o formulário de registro.
 - **Resultados Esperados:** 
   - O sistema deve rejeitar o ID.
   - O sistema deve informar que o ID já está em uso e pedir para o usuário escolher outro.
@@ -28,9 +28,9 @@
 #### Cenário 3: Falha no registro por e-mail inválido
 - **Pré-condição:** O e-mail não segue o formato válido (por exemplo, falta o `@`).
 - **Passos:**
-  1. Preencher o campo e-mail com um formato inválido.
-  2. Preencher os demais campos obrigatórios com dados válidos.
-  3. Submeter o formulário de registro.
+1. Preencher o campo e-mail com um formato inválido.
+2. Preencher os demais campos obrigatórios com dados válidos.
+3. Submeter o formulário de registro.
 - **Resultados Esperados:** 
   - O sistema deve rejeitar o e-mail.
   - O sistema deve informar que o formato do e-mail é inválido.
