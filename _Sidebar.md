@@ -20,16 +20,16 @@
 
 # Especificações
 * [UC_01 Registro de Usuário](UC_01)
-* [UC_02](UC_02)
-* [UC_03](UC_03)
-* [UC_04](UC_04)
-* [UC_05](UC_05)
-* [UC_06](UC_06)
-* [UC_07](UC_07)
-* [UC_08](UC_08)
-* [UC_09](UC_09)
-* [UC_10](UC_10)
-* [UC_11](UC_11)
+* [UC_02 Reserva de Horário no Playground](UC_02)
+* [UC_03 Gestão de Playground](UC_03)
+* [UC_04 Administração do Sistema](UC_04)
+* [UC_05 Realizar Pagamento](UC_05)
+* [UC_06 Cancelamento de Reserva](UC_06)
+* [UC_07 Enviar Convites](UC_07)
+* [UC_08 Gerir eWallet](UC_08)
+* [UC_09 Visualizar Reservas](UC_09)
+* [UC_10 Procurar Playground](UC_10)
+* [UC_11 Geração de Relatórios](UC_11)
 
 # Testes de Caso de Uso
 * [TC_UC_01](TC_UC_01)
