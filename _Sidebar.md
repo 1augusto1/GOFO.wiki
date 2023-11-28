@@ -17,3 +17,6 @@
 
 # Issues
 * [Issues](https://github.com/1augusto1/GOFO/issues)
+
+# Especificações
+
