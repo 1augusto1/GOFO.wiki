@@ -32,3 +32,14 @@
 * [UC_11](UC_11)
 
 # Testes de Caso de Uso
+* [TC_UC_01](TC_UC_01)
+* [TC_UC_02](TC_UC_02)
+* [TC_UC_03](TC_UC_03)
+* [TC_UC_04](TC_UC_04)
+* [TC_UC_05](TC_UC_05)
+* [TC_UC_06](TC_UC_06)
+* [TC_UC_07](TC_UC_07)
+* [TC_UC_08](TC_UC_08)
+* [TC_UC_09](TC_UC_09)
+* [TC_UC_10](TC_UC_10)
+* [TC_UC_11](TC_UC_11)
