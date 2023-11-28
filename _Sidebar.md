@@ -19,7 +19,7 @@
 * [Issues](https://github.com/1augusto1/GOFO/issues)
 
 # Especificações
-* [UC_01](UC_01)
+* [UC_01 Registro de Usuário](UC_01)
 * [UC_02](UC_02)
 * [UC_03](UC_03)
 * [UC_04](UC_04)
