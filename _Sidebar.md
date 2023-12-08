@@ -11,14 +11,6 @@
 * [Diagrama de Máquina de Estado](Diagrama-de-Máquina-de-Estado)
 
 # Especificações
-
-# CL
-* [Actions](https://github.com/1augusto1/GOFO/actions)
-
-# Issues
-* [Issues](https://github.com/1augusto1/GOFO/issues)
-
-# Especificações
 * [UC_01 Registro de Usuário](UC_01)
 * [UC_02 Reserva de Horário no Playground](UC_02)
 * [UC_03 Gestão de Playground](UC_03)
@@ -30,6 +22,12 @@
 * [UC_09 Visualizar Reservas](UC_09)
 * [UC_10 Procurar Playground](UC_10)
 * [UC_11 Geração de Relatórios](UC_11)
+
+# CL
+* [Actions](https://github.com/1augusto1/GOFO/actions)
+
+# Issues
+* [Issues](https://github.com/1augusto1/GOFO/issues)
 
 # Testes de Caso de Uso
 * [TC_UC_01](TC_UC_01)
